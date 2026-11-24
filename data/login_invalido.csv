@@ -1,0 +1,5 @@
+*** test Cases ***,${email},${senha},${mensagem}
+Senha incorreta,rafaella@rothmail.com,senha_errada,Email e/ou senha inválidos
+E-mail nao cadastrado,invalido@tan.com.br,admin123,Email e/ou senha inválidos
+Sem email,,admin123,Email é obrigatório
+Sem senha,rafaella@rothmail.com,,Password é obrigatório
