@@ -1,0 +1,8 @@
+[tool.robocop.lint]
+configure = [
+    # linha com até 120 caracteres
+    "line-too-long.line_length=120",
+
+    # teste longo demais passa a ser erro (E)
+    "too-long-test-case.severity=E",
+]
